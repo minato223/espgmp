@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employés - Gestion Employés</title>
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/employees.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Gestion des Employés</h1>
+            <div class="header-actions">
+                <button id="addEmployeeBtn" class="btn btn-primary">+ Ajouter un employé</button>
+                <button id="logoutBtn" class="btn btn-secondary">Déconnexion</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Rechercher un employé...">
+            </div>
+
+            <div class="employees-grid" id="employeesGrid">
+                <!-- Les employés seront chargés ici -->
+            </div>
+
+            <div id="noEmployees" class="no-data" style="display: none;">
+                <h3>Aucun employé trouvé</h3>
+                <p>Commencez par ajouter votre premier employé.</p>
+                <button class="btn btn-primary" onclick="window.location.href='employee-form.html'">
+                    + Ajouter un employé
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal de confirmation de suppression -->
+    <div id="deleteModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h3>Confirmer la suppression</h3>
+            <p>Êtes-vous sûr de vouloir supprimer cet employé ?</p>
+            <div class="modal-actions">
+                <button id="confirmDelete" class="btn btn-danger">Supprimer</button>
+                <button id="cancelDelete" class="btn btn-secondary">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/employees.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Gestion Employés</title>
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/login.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>Gestion des Employés</h1>
+                <p>Connectez-vous pour accéder à l'application</p>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="username">Nom d'utilisateur</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Se connecter</button>
+
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+            </form>
+
+            <div class="login-info">
+                <p><strong>Identifiants de test:</strong></p>
+                <p>Nom d'utilisateur: <code>admin</code></p>
+                <p>Mot de passe: <code>password</code></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- <script src="js/login.js"></script> -->
+    <script type="module" src="./js/login.js"></script>
+
+</body>
+
+</html>

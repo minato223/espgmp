@@ -1,0 +1,17 @@
+{
+    "name": "employee-crud-app",
+    "version": "1.0.0",
+    "description": "Application CRUD pour la gestion des employés",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev": "electron . --dev"
+    },
+    "devDependencies": {
+        "electron": "^37.2.6"
+    },
+    "dependencies": {
+        "axios": "^1.11.0",
+        "electron-store": "^10.1.0"
+    }
+}

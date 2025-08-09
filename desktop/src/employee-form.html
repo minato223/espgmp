@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employé - Gestion Employés</title>
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/form.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-nav">
+                <button id="backBtn" class="btn btn-secondary">← Retour</button>
+                <h1 id="formTitle">Ajouter un employé</h1>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="form-container">
+                <form id="employeeForm" class="employee-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Prénom *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastname">Nom *</label>
+                            <input type="text" id="lastname" name="lastname" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job">Poste *</label>
+                            <input type="text" id="job" name="job" required>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="hiringDate">Date d'embauche</label>
+                            <input type="date" id="hiringDate" name="hiringDate">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary" id="saveBtn">
+                            Enregistrer
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="cancelBtn">
+                            Annuler
+                        </button>
+                    </div>
+
+                    <div id="errorMessage" class="error-message" style="display: none;"></div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/employee-form.js"></script>
+</body>
+
+</html>
